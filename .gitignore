@@ -1,0 +1,9 @@
+# Local exports and browser diagnostics
+facebook-group-remover-report*.json
+*inventory*.json
+*journal*.json
+*.log
+*.har
+.env*
+__pycache__/
+.venv/
